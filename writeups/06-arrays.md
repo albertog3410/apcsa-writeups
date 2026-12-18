@@ -5,6 +5,6 @@
 ## Concept: Arrays
 
 ### Context
-
+So far in APCSA, 
 
 
