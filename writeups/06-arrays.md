@@ -9,8 +9,17 @@ So far in APCSA, I have learned how to create **Arrays** and how to traverse the
 
 When starting this unit, I already had some difficultly understanding not what arrays are, but how I could use ``for`` loops to navigate and alter an array. However, as I went through the <a href="https://courses.projectstem.org/">ProjectSTEM</a> courses, it became a little more clearer to understand.
 
+* Enhanced loop/for-each loop - Easier form of a loop that traverses through the entire array of elements. Only goes forward and cannot be used alter an array or allow us to access the index of the element it is currently accessing,
+
+```js 
+for (double n : arr)
+{
+ System.out.println(n + " ");
+}
+```
 
 ### Insertion and Deletion
+Insertion as it sounds like, involves inserting a new value into an array at a certain position. Values that are from that position are pushed to the right. Due to the length of the array, the very last item is deleted because it has no place to be stored.
 
 
 ### What Confused Me About it + How I Came to Understand By
