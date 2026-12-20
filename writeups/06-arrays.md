@@ -21,8 +21,25 @@ for (double n : arr)
 ### Insertion and Deletion
 Insertion as it sounds like, involves inserting a new value into an array at a certain position. Values that are from that position are pushed to the right. Due to the length of the array, the very last item is deleted because it has no place to be stored.
 
+```js
+public static void insert(int[] nums, int val, int pos)
+{
+ for (int i = nums.length - 1; i > pos; i--)
+ {
+   nums[i] = nums[i - 1]; // shifts all values from pos to the right
+ }
+ nums[pos] = val;
+}
+int[] arr = {2, 3, 7, 11, 4, 8};
+insert(arr, 9, 3);
+// returns {2, 3, 7, 9, 11, 4}
 
-### What Confused Me About it + How I Came to Understand By
+```
+
+Deletion is similar to Insertion, involves shifting the others to delete an element from a certain position. Shifting the strings/values in front of the deleted value to the left. 
+
+
+
 
 
 
