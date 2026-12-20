@@ -19,7 +19,7 @@ for (double n : arr)
 ```
 
 ### Insertion and Deletion
-Insertion as it sounds like, involves inserting a new value into an array at a certain position. Values that are from that position are pushed to the right. Due to the length of the array, the very last item is deleted because it has no place to be stored.
+Insertion as it sounds like, involves inserting a new value into an array at a certain position. Values that are from that position are pushed to the right. Due to the length of the array, the very last item is deleted because it has no place to be stored. When I had to recreate this in a ProjectSTEM coding activity, I was confused as to how I was meant to shift the elements in an any direction. 
 
 ```js
 public static void insert(int[] nums, int val, int pos)
@@ -36,7 +36,7 @@ insert(arr, 9, 3);
 
 ```
 
-Deletion is similar to Insertion, involves shifting the others to delete an element from a certain position. Shifting the strings/values in front of the deleted value to the left. 
+Deletion is similar to Insertion, involves shifting the other elements to delete an singular element from a certain position. Instead of shifting the elements to the right, the strings/values in front of the deleted value would be shifted to the left. 
 
 
 
