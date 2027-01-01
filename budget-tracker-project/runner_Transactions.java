@@ -3,7 +3,6 @@ import java.util.ArrayList;
 public class runner_Transactions{
   public static void main(String[] args){ 
 Scanner scan = new Scanner(System.in);
-double userTotal = 0;
 
 String choice = "";
        while(!choice.equals("n")) {
@@ -28,9 +27,16 @@ String choice = "";
               System.out.println("Enter the number of incomes that you want to do:");
               double totalExp = 0;
               double totalInc = 0;
+              double userTotal = 0;
+
+
               int incLen = scan.nextInt();
+
+
               System.out.println("Enter the number of expenses that you want to do:");
               int expLen = scan.nextInt();
+
+
               // Incomes
               if(incLen >= 0) {
                   
@@ -39,9 +45,7 @@ String choice = "";
                   double income = scan.nextDouble();
                   totalInc += income;
 
-                System.out.println("On what month did you recieve this income?");
-                  String incMonth = scan.nextLine();
-
+            
                 }
               }
               // Expenses
@@ -53,10 +57,10 @@ String choice = "";
                   totalExp += expenses;
           }
               }
-              
-System.out.println(totalExp);
-System.out.println(totalInc);
-
+      userTotal = totalInc - totalExp;
+      System.out.println(totalExp);
+      System.out.println(totalInc);
+      System.out.println("$" + userTotal);
            }
            public static void viewTransactions() {
 
