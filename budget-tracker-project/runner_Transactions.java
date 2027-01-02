@@ -28,7 +28,7 @@ String choice = "";
               double totalExp = 0;
               double totalInc = 0;
               double userTotal = 0;
-
+              
 
               int incLen = scan.nextInt();
 
